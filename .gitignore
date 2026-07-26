@@ -5,3 +5,4 @@ venv/
 *.png
 cookies.json
 chrome-profile/
+.github_token
